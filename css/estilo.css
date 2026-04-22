@@ -1,0 +1,58 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background: rgb(247, 247, 235);
+    color: #333333;
+}
+
+header{
+    background: #3f81b8;
+    color:white;
+    padding: 40px;
+    text-align: center;
+}
+
+header h1{
+    margin: 0;
+    font-size: 40px;
+}
+header p{
+    font-size: 20px;
+}
+
+section{
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card{
+    background: white;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 10px;
+    box-shadow: 2 2px 6px rgba(0,0, 0, 1);
+}
+.skills span{
+display: inline-block;
+background: #111;
+ color: white;
+ padding: 5px 5px;
+ margin: 3px;
+ border-radius: 5px;
+ font-size: 14px;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #3f81b8;
+    color: white;
+    margin-top: 30px;
+}
+
+a{
+    color: #007bff;
+    text-decoration: none;
+}
+
